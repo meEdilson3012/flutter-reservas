@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 ///   flutter run -d chrome --web-port 3000 --dart-define=API_URL=http://localhost:8080
 ///   (emulador Android: --dart-define=API_URL=http://10.0.2.2:8080)
 class Config {
-  static const apiUrl = String.fromEnvironment('API_URL', defaultValue: 'http://localhost:8080');
+  static const apiUrl = String.fromEnvironment('API_URL', defaultValue: 'https://api-reservas-1-zjal.onrender.com');
   static const nomeBarbearia = String.fromEnvironment('NOME_BARBEARIA', defaultValue: 'Barbearia');
   static const endereco = String.fromEnvironment('ENDERECO', defaultValue: 'Endereço da barbearia');
   static const moeda = String.fromEnvironment('MOEDA', defaultValue: 'XOF');

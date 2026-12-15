@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "reservas-salao-d0a29"
-  }
+  },
+  "targets": {
+    "reservas-salao-d0a29": {
+      "hosting": {
+        "flutter": [
+          "gestao-salao-123456"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }
